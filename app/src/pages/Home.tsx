@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowDown,
-  ArrowRight,
   Building2,
   Cable,
   CheckCircle2,
@@ -15,7 +14,7 @@ import {
 import heroBg from "@/assets/hero-bg.jpg";
 import novaBg from "@/assets/nova380-bg.png";
 import { ContactForm } from "@/components/ContactForm";
-import { CatalogBrowser } from "@/components/CatalogBrowser";
+import { CatalogPreview } from "@/components/CatalogPreview";
 import { useReveal } from "@/hooks/useReveal";
 import { useTilt } from "@/hooks/useTilt";
 import { SITE, waLink } from "@/lib/site";
@@ -258,28 +257,6 @@ function Servicios() {
           {services.map((s) => (
             <ServiceCard key={s.title} {...s} />
           ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function CatalogPreview() {
-  return (
-    <section id="catalogo" className="bg-[var(--surface)] py-20 md:py-28">
-      <div className="mx-auto max-w-7xl px-4 md:px-6">
-        <div className="reveal mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl">
-            <p className="font-display text-sm font-semibold uppercase tracking-widest text-gold-dark">Catálogo</p>
-            <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-4xl">Energía Eaton y Fibra Óptica</h2>
-            <p className="mt-4 text-navy/70">Catálogo técnico por categoría, sin precios. Cotiza cada ítem por WhatsApp.</p>
-          </div>
-          <Link to="/catalogo" className="btn-gold">
-            Abrir catálogo completo <ArrowRight size={18} aria-hidden />
-          </Link>
-        </div>
-        <div className="reveal">
-          <CatalogBrowser compact />
         </div>
       </div>
     </section>
