@@ -3,7 +3,11 @@ import {
   BatteryCharging,
   Cable,
   Cpu,
+  HardDrive,
+  Laptop,
+  Monitor,
   Plug,
+  Printer,
   Search,
   Server,
   Shield,
@@ -14,9 +18,11 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { catalogo, CATALOG_CATEGORIES, groupBySubcategory, type CatalogItem } from "@/data/catalogo";
 import { waLink } from "@/lib/site";
 
+type CategoryFilter = "all" | "energia" | "fibra" | "tecnologia";
+
 type Props = {
   compact?: boolean;
-  initialCategory?: "all" | "energia" | "fibra";
+  initialCategory?: CategoryFilter;
 };
 
 const SUB_ICON: Record<string, typeof Zap> = {
@@ -39,30 +45,58 @@ const SUB_ICON: Record<string, typeof Zap> = {
   Rosetas: Cable,
   "Preformados de Tensión": Wrench,
   "Herramientas e Instalación": Wrench,
+  Monitores: Monitor,
+  "Monitores Gaming": Monitor,
+  Portátiles: Laptop,
+  Tablets: Laptop,
+  "All-in-One": Laptop,
+  Almacenamiento: HardDrive,
+  Memoria: HardDrive,
+  Pendrive: HardDrive,
+  Impresoras: Printer,
+  Consumibles: Printer,
+  "UPS y Reguladores": BatteryCharging,
+  Redes: Server,
+  "SAT / POS": Printer,
+  Havit: Cpu,
+  Logitech: Cpu,
+  "Cooling / Case": Wrench,
 };
 
 function iconFor(item: CatalogItem) {
-  return SUB_ICON[item.subcategory] ?? (item.category === "energia" ? Zap : Cable);
+  if (SUB_ICON[item.subcategory]) return SUB_ICON[item.subcategory];
+  if (item.category === "energia") return Zap;
+  if (item.category === "fibra") return Cable;
+  return Laptop;
 }
 
 function accent(item: CatalogItem) {
-  return item.category === "energia"
-    ? {
-        bar: "from-amber-500/90 to-gold",
-        chip: "bg-amber-500/15 text-amber-900 border-amber-500/25",
-        panel: "from-navy via-navy-light to-[#1a3a5c]",
-        glow: "rgba(201,162,39,0.35)",
-      }
-    : {
-        bar: "from-sky-400 to-cyan-300",
-        chip: "bg-sky-500/15 text-sky-950 border-sky-500/25",
-        panel: "from-[#06263f] via-[#0a3a5c] to-navy",
-        glow: "rgba(56,189,248,0.35)",
-      };
+  if (item.category === "energia") {
+    return {
+      bar: "from-amber-500/90 to-gold",
+      chip: "bg-amber-500/15 text-amber-900 border-amber-500/25",
+      panel: "from-navy via-navy-light to-[#1a3a5c]",
+      glow: "rgba(201,162,39,0.35)",
+    };
+  }
+  if (item.category === "fibra") {
+    return {
+      bar: "from-sky-400 to-cyan-300",
+      chip: "bg-sky-500/15 text-sky-950 border-sky-500/25",
+      panel: "from-[#06263f] via-[#0a3a5c] to-navy",
+      glow: "rgba(56,189,248,0.35)",
+    };
+  }
+  return {
+    bar: "from-violet-400 to-fuchsia-300",
+    chip: "bg-violet-500/15 text-violet-950 border-violet-500/25",
+    panel: "from-[#1a1030] via-[#2a1848] to-navy",
+    glow: "rgba(167,139,250,0.4)",
+  };
 }
 
 export function CatalogBrowser({ compact = false, initialCategory = "all" }: Props) {
-  const [category, setCategory] = useState<"all" | "energia" | "fibra">(initialCategory);
+  const [category, setCategory] = useState<CategoryFilter>(initialCategory);
   const [q, setQ] = useState("");
 
   useEffect(() => {
@@ -90,11 +124,12 @@ export function CatalogBrowser({ compact = false, initialCategory = "all" }: Pro
 
   const energiaCount = catalogo.filter((i) => i.category === "energia").length;
   const fibraCount = catalogo.filter((i) => i.category === "fibra").length;
+  const techCount = catalogo.filter((i) => i.category === "tecnologia").length;
 
   return (
     <div>
       {!compact && (
-        <div className="mb-8 grid gap-4 md:grid-cols-2">
+        <div className="mb-8 grid gap-4 md:grid-cols-3">
           <button
             type="button"
             onClick={() => setCategory("energia")}
@@ -107,14 +142,12 @@ export function CatalogBrowser({ compact = false, initialCategory = "all" }: Pro
             <div className="relative z-10 flex items-start justify-between gap-4 text-white">
               <div>
                 <p className="font-display text-xs font-semibold uppercase tracking-[0.2em] text-gold">Línea energía</p>
-                <h3 className="mt-2 font-display text-2xl font-bold">UPS Eaton & PDU</h3>
-                <p className="mt-2 max-w-sm text-sm text-white/75">
-                  Protección eléctrica, transferencia automática y gestión de rack.
-                </p>
+                <h3 className="mt-2 font-display text-xl font-bold md:text-2xl">UPS Eaton & PDU</h3>
+                <p className="mt-2 max-w-sm text-sm text-white/75">Protección eléctrica y rack.</p>
                 <p className="mt-4 font-display text-3xl font-bold text-gold">{energiaCount}</p>
-                <p className="text-xs text-white/60">productos técnicos</p>
+                <p className="text-xs text-white/60">productos</p>
               </div>
-              <Zap className="text-gold" size={40} aria-hidden />
+              <Zap className="text-gold" size={36} aria-hidden />
             </div>
           </button>
 
@@ -130,14 +163,35 @@ export function CatalogBrowser({ compact = false, initialCategory = "all" }: Pro
             <div className="relative z-10 flex items-start justify-between gap-4 text-white">
               <div>
                 <p className="font-display text-xs font-semibold uppercase tracking-[0.2em] text-sky-300">Línea óptica</p>
-                <h3 className="mt-2 font-display text-2xl font-bold">Fibra Óptica STC</h3>
-                <p className="mt-2 max-w-sm text-sm text-white/75">
-                  Drop, aéreo, ODF, splitters, empalme y herramientas FTTH.
-                </p>
+                <h3 className="mt-2 font-display text-xl font-bold md:text-2xl">Fibra Óptica STC</h3>
+                <p className="mt-2 max-w-sm text-sm text-white/75">Drop, ODF, FTTH y empalme.</p>
                 <p className="mt-4 font-display text-3xl font-bold text-sky-300">{fibraCount}</p>
-                <p className="text-xs text-white/60">productos técnicos</p>
+                <p className="text-xs text-white/60">productos</p>
               </div>
-              <Cable className="text-sky-300" size={40} aria-hidden />
+              <Cable className="text-sky-300" size={36} aria-hidden />
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setCategory("tecnologia")}
+            className={`group relative overflow-hidden rounded-3xl border p-6 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${
+              category === "tecnologia"
+                ? "border-violet-300 shadow-[0_12px_40px_-12px_rgba(167,139,250,0.5)]"
+                : "border-navy/10 hover:border-violet-300/50"
+            }`}
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-[#1a1030] via-[#2a1848] to-navy" />
+            <div className="absolute -right-6 -top-6 h-32 w-32 rounded-full bg-violet-400/25 blur-2xl transition group-hover:bg-violet-400/40" />
+            <div className="relative z-10 flex items-start justify-between gap-4 text-white">
+              <div>
+                <p className="font-display text-xs font-semibold uppercase tracking-[0.2em] text-violet-300">Línea tecnología</p>
+                <h3 className="mt-2 font-display text-xl font-bold md:text-2xl">Computación SUPRICOM</h3>
+                <p className="mt-2 max-w-sm text-sm text-white/75">Laptops, monitores, periféricos y más.</p>
+                <p className="mt-4 font-display text-3xl font-bold text-violet-300">{techCount}</p>
+                <p className="text-xs text-white/60">productos</p>
+              </div>
+              <Laptop className="text-violet-300" size={36} aria-hidden />
             </div>
           </button>
         </div>
@@ -175,22 +229,25 @@ export function CatalogBrowser({ compact = false, initialCategory = "all" }: Pro
       <div className="mt-8 space-y-12">
         {limited.map(([sub, items]) => {
           const Icon = SUB_ICON[sub] ?? Zap;
-          const isEnergia = items[0]?.category === "energia";
+          const cat = items[0]?.category;
+          const badge =
+            cat === "energia"
+              ? "bg-navy text-gold"
+              : cat === "fibra"
+                ? "bg-[#0a3a5c] text-sky-300"
+                : "bg-[#2a1848] text-violet-300";
+          const lineLabel = cat === "energia" ? "Energía" : cat === "fibra" ? "Fibra óptica" : "Tecnología";
 
           return (
             <section key={sub} aria-labelledby={`sub-${sub}`}>
               <div className="mb-5 flex flex-wrap items-end justify-between gap-3 border-b border-navy/10 pb-4">
                 <div className="flex items-center gap-3">
-                  <span
-                    className={`flex h-11 w-11 items-center justify-center rounded-2xl ${
-                      isEnergia ? "bg-navy text-gold" : "bg-[#0a3a5c] text-sky-300"
-                    }`}
-                  >
+                  <span className={`flex h-11 w-11 items-center justify-center rounded-2xl ${badge}`}>
                     <Icon size={20} aria-hidden />
                   </span>
                   <div>
                     <p className="font-display text-[11px] font-semibold uppercase tracking-[0.18em] text-navy/45">
-                      {isEnergia ? "Energía" : "Fibra óptica"}
+                      {lineLabel}
                     </p>
                     <h3 id={`sub-${sub}`} className="font-display text-xl font-bold text-navy md:text-2xl">
                       {sub}

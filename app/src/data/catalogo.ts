@@ -1,9 +1,11 @@
-/** Catálogo sem precios — fuentes: EATON Venezuela 2026 + Lista nueva linea FO */
+/** Catálogo sem precios — Eaton/FO + SUPRICOM Nov 2026 */
+import { catalogoSupricom } from "./catalogo-supricom";
+
 export type CatalogItem = {
   sku: string;
   name: string;
   brand: string;
-  category: "energia" | "fibra";
+  category: "energia" | "fibra" | "tecnologia";
   subcategory: string;
   description: string;
 };
@@ -11,9 +13,10 @@ export type CatalogItem = {
 export const CATALOG_CATEGORIES = [
   { id: "energia", label: "Energía — UPS y PDU" },
   { id: "fibra", label: "Fibra Óptica" },
+  { id: "tecnologia", label: "Tecnología / Computación" },
 ] as const;
 
-export const catalogo: CatalogItem[] = [
+const catalogoBase: CatalogItem[] = [
   // UPS Eaton 9PX
   { sku: "9PX1500RT", name: "UPS 9PX 1500VA", brand: "Eaton", category: "energia", subcategory: "UPS Online Double-Conversion (9PX)", description: "UPS online doble conversión rack/torre; entrada 5-15P; (8) 5-15R 120 V; VRLA; hasta 4 EBM; 2U; bypass interno." },
   { sku: "9PX2000RT", name: "UPS 9PX 2000VA", brand: "Eaton", category: "energia", subcategory: "UPS Online Double-Conversion (9PX)", description: "UPS online doble conversión rack/torre; entrada 5-20P; (6) 5-20R + (1) L5-20R 120 V; VRLA; hasta 4 EBM; 2U." },
@@ -112,6 +115,8 @@ export const catalogo: CatalogItem[] = [
   { sku: "STC-FO-TKM1", name: "Kit de Herramientas FTTH", brand: "STC", category: "fibra", subcategory: "Herramientas e Instalación", description: "Kit de herramientas FTTH." },
   { sku: "STC-FO-SPTM1", name: "Tubo Protector de Fusión", brand: "STC", category: "fibra", subcategory: "Herramientas e Instalación", description: "Tubo protector transparente para fusiones de fibra." },
 ];
+
+export const catalogo: CatalogItem[] = [...catalogoBase, ...catalogoSupricom];
 
 export function groupBySubcategory(items: CatalogItem[]) {
   const map = new Map<string, CatalogItem[]>();

@@ -21,12 +21,21 @@ export default function Catalogo() {
         <div className="mt-6 max-w-3xl">
           <h1 className="font-display text-4xl font-bold text-navy md:text-5xl">Catálogo de Productos</h1>
           <p className="mt-4 text-lg text-navy/70">
-            Líneas Eaton / Tripp Lite (UPS y PDU) y fibra óptica STC. Sin precios publicados — cotiza por WhatsApp.
+            Eaton / Tripp Lite, fibra óptica STC y tecnología / computación (SUPRICOM). Sin precios publicados — cotiza por WhatsApp.
           </p>
         </div>
-        {/* Sin .reveal aquí: el listado debe verse siempre */}
         <div className="mt-10">
-          <CatalogBrowser initialCategory={params.get("linea") === "fibra" ? "fibra" : params.get("linea") === "energia" ? "energia" : "all"} />
+          <CatalogBrowser
+            initialCategory={
+              params.get("linea") === "fibra"
+                ? "fibra"
+                : params.get("linea") === "energia"
+                  ? "energia"
+                  : params.get("linea") === "tecnologia"
+                    ? "tecnologia"
+                    : "all"
+            }
+          />
         </div>
       </div>
     </main>

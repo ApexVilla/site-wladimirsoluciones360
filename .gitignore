@@ -18,3 +18,8 @@ dist.bkp-*/
 # build da fonte (o artefato publicado fica na raiz do site)
 app/dist/
 app/node_modules/
+
+# listas de preço do cliente (não publicar valores)
+*.xlsx
+*.xls
+app/src/data/*-raw.json
