@@ -3,7 +3,6 @@ import {
   BatteryCharging,
   Cable,
   Cpu,
-  MessageCircle,
   Plug,
   Search,
   Server,
@@ -11,6 +10,7 @@ import {
   Wrench,
   Zap,
 } from "lucide-react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { catalogo, CATALOG_CATEGORIES, groupBySubcategory, type CatalogItem } from "@/data/catalogo";
 import { waLink } from "@/lib/site";
 
@@ -306,7 +306,7 @@ function CatalogCard({ item }: { item: CatalogItem }) {
           rel="noopener noreferrer"
           className="btn-gold mt-5 w-full !rounded-2xl py-3 text-sm"
         >
-          <MessageCircle size={16} aria-hidden />
+          <WhatsAppIcon className="h-4 w-4" />
           Cotizar por WhatsApp
         </a>
       </div>

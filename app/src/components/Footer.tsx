@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { SITE, waLink } from "@/lib/site";
 
 export function Footer() {
@@ -45,7 +46,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
-                <MessageCircle size={16} className="text-gold" aria-hidden />
+                <WhatsAppIcon className="h-4 w-4 text-gold" />
                 WhatsApp {SITE.phoneDisplay}
               </a>
             </li>
@@ -56,7 +57,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
-                <MessageCircle size={16} className="text-gold" aria-hidden />
+                <WhatsAppIcon className="h-4 w-4 text-gold" />
                 WhatsApp {SITE.phone2Display}
               </a>
             </li>

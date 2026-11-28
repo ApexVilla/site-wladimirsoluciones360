@@ -1,6 +1,6 @@
 import { FormEvent, useMemo, useState } from "react";
-import { MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { SITE, waLink } from "@/lib/site";
 
 type FormState = {
@@ -104,7 +104,7 @@ export function ContactForm() {
       </Field>
 
       <button type="submit" className="btn-gold w-full py-4 text-base">
-        <MessageCircle size={18} aria-hidden />
+        <WhatsAppIcon className="h-[18px] w-[18px]" />
         Revisar solicitud para WhatsApp
       </button>
 
