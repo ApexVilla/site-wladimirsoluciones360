@@ -14,3 +14,7 @@ __pycache__/
 *.log
 .DS_Store
 dist.bkp-*/
+
+# build da fonte (o artefato publicado fica na raiz do site)
+app/dist/
+app/node_modules/
