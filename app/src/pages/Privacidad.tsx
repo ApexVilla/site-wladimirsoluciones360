@@ -21,7 +21,7 @@ export default function Privacidad() {
           <li>{SITE.name}</li>
           <li>País: {SITE.country}</li>
           <li>Correo: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
-          <li>Teléfono / WhatsApp: {SITE.phoneDisplay}</li>
+          <li>Teléfono / WhatsApp: {SITE.phoneDisplay} · {SITE.phone2Display}</li>
         </ul>
 
         <h2 className="mt-10 font-display text-2xl font-bold text-navy">2. Datos que recogemos</h2>

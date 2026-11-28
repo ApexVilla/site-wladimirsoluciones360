@@ -450,8 +450,11 @@ function Contacto() {
           <ul className="mt-8 space-y-4 text-white/85">
             <li>
               <span className="block text-sm text-gold">Teléfono / WhatsApp</span>
-              <a href={`tel:${SITE.phoneTel}`} className="text-lg font-semibold hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+              <a href={`tel:${SITE.phoneTel}`} className="block text-lg font-semibold hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
                 {SITE.phoneDisplay}
+              </a>
+              <a href={`tel:${SITE.phone2Tel}`} className="mt-1 block text-lg font-semibold hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                {SITE.phone2Display}
               </a>
             </li>
             <li>

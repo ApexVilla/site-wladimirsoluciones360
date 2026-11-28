@@ -27,6 +27,12 @@ export function Footer() {
               </a>
             </li>
             <li>
+              <a href={`tel:${SITE.phone2Tel}`} className="inline-flex items-center gap-2 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                <Phone size={16} className="text-gold" aria-hidden />
+                {SITE.phone2Display}
+              </a>
+            </li>
+            <li>
               <a href={`mailto:${SITE.email}`} className="inline-flex items-center gap-2 break-all hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
                 <Mail size={16} className="text-gold" aria-hidden />
                 {SITE.email}
@@ -40,7 +46,18 @@ export function Footer() {
                 className="inline-flex items-center gap-2 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
                 <MessageCircle size={16} className="text-gold" aria-hidden />
-                WhatsApp
+                WhatsApp {SITE.phoneDisplay}
+              </a>
+            </li>
+            <li>
+              <a
+                href={waLink("Hola, escribo desde el sitio web.", "secondary")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              >
+                <MessageCircle size={16} className="text-gold" aria-hidden />
+                WhatsApp {SITE.phone2Display}
               </a>
             </li>
           </ul>
