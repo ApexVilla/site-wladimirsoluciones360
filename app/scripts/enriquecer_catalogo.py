@@ -1580,11 +1580,35 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "catalogo.json").write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
     (OUT / "resumen.json").write_text(json.dumps(resumen, ensure_ascii=False, indent=2), encoding="utf8")
+    n_urls = write_sitemap(products, resumen)
+    print(f"sitemap.xml: {n_urls} URLs")
     by = Counter(p["linea"] for p in products)
     n2 = sum(len(p["specs"]) - (1 if p.get("color") else 0) >= 2 for p in products)
     n3 = sum(len(p["specs"]) - (1 if p.get("color") else 0) >= 3 for p in products)
     print(f"OK: {len(products)} productos | por línea {dict(by)} | {len(set(p['tipo'] for p in products))} tipos | "
           f"{len(resumen['marcas'])} marcas | specs>=2: {n2} specs>=3: {n3} | review: {sum(1 for p in products if p.get('review'))}")
+
+
+SITE = "https://wladimirsoluciones360.com"
+PUBLIC = Path(__file__).resolve().parent.parent / "public"
+
+
+def write_sitemap(products, resumen):
+    """public/sitemap.xml: páginas fijas, una por línea y tipo, y una por producto (/catalogo/<id>)."""
+    from datetime import date
+    from xml.sax.saxutils import escape
+
+    today = date.today().isoformat()
+    urls = ["/", "/catalogo"]
+    for l in resumen["lineas"]:
+        urls.append(f"/catalogo?linea={l['id']}")
+        urls += [f"/catalogo?linea={l['id']}&tipo={t['slug']}" for t in l["tipos"]]
+    urls += [f"/catalogo/{p['id']}" for p in products]
+    urls.append("/privacidad")
+    body = "\n".join(f"  <url><loc>{escape(SITE + u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n'
+    (PUBLIC / "sitemap.xml").write_text(xml, encoding="utf8")
+    return len(urls)
 
 
 if __name__ == "__main__":
