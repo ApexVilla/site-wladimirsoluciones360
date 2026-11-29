@@ -1,0 +1,1509 @@
+{
+  "total": 728,
+  "lineas": [
+    {
+      "id": "energia",
+      "label": "Energía",
+      "count": 23,
+      "tipos": [
+        {
+          "slug": "pdu",
+          "label": "PDU y regletas",
+          "count": 11,
+          "family": "pdu"
+        },
+        {
+          "slug": "ups",
+          "label": "UPS",
+          "count": 6,
+          "family": "ups"
+        },
+        {
+          "slug": "accesorios-ups",
+          "label": "Accesorios UPS",
+          "count": 2,
+          "family": "ups"
+        },
+        {
+          "slug": "bancos-baterias",
+          "label": "Bancos de baterías",
+          "count": 2,
+          "family": "ebm"
+        },
+        {
+          "slug": "gestion-red-ups",
+          "label": "Gestión y red UPS",
+          "count": 2,
+          "family": "red"
+        }
+      ]
+    },
+    {
+      "id": "fibra",
+      "label": "Fibra óptica",
+      "count": 54,
+      "tipos": [
+        {
+          "slug": "herrajes-herramientas",
+          "label": "Herrajes y herramientas",
+          "count": 11,
+          "family": "herramienta"
+        },
+        {
+          "slug": "cajas-rosetas",
+          "label": "Cajas y rosetas",
+          "count": 9,
+          "family": "caja"
+        },
+        {
+          "slug": "cables-drop",
+          "label": "Cables drop",
+          "count": 8,
+          "family": "carrete"
+        },
+        {
+          "slug": "patch-cords",
+          "label": "Patch cords",
+          "count": 8,
+          "family": "patchcord"
+        },
+        {
+          "slug": "cables-aereos",
+          "label": "Cables aéreos",
+          "count": 5,
+          "family": "carrete"
+        },
+        {
+          "slug": "splitters",
+          "label": "Splitters",
+          "count": 5,
+          "family": "conector"
+        },
+        {
+          "slug": "conectores",
+          "label": "Conectores y adaptadores",
+          "count": 3,
+          "family": "conector"
+        },
+        {
+          "slug": "odf-paneles",
+          "label": "ODF y paneles",
+          "count": 3,
+          "family": "caja"
+        },
+        {
+          "slug": "pigtails",
+          "label": "Pigtails",
+          "count": 2,
+          "family": "patchcord"
+        }
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "label": "Tecnología",
+      "count": 651,
+      "tipos": [
+        {
+          "slug": "mouse",
+          "label": "Mouse",
+          "count": 99,
+          "family": "mouse"
+        },
+        {
+          "slug": "audifonos",
+          "label": "Audífonos",
+          "count": 79,
+          "family": "audio"
+        },
+        {
+          "slug": "tintas-toner",
+          "label": "Tintas y tóner",
+          "count": 79,
+          "family": "tinta"
+        },
+        {
+          "slug": "teclados",
+          "label": "Teclados",
+          "count": 43,
+          "family": "teclado"
+        },
+        {
+          "slug": "parlantes",
+          "label": "Parlantes",
+          "count": 37,
+          "family": "audio"
+        },
+        {
+          "slug": "bolsos-mochilas",
+          "label": "Bolsos y mochilas",
+          "count": 36,
+          "family": "mochila"
+        },
+        {
+          "slug": "impresoras",
+          "label": "Impresoras",
+          "count": 21,
+          "family": "impresora"
+        },
+        {
+          "slug": "accesorios",
+          "label": "Accesorios de cómputo",
+          "count": 20,
+          "family": "componente"
+        },
+        {
+          "slug": "cables-adaptadores",
+          "label": "Hubs, cables y adaptadores",
+          "count": 19,
+          "family": "conector"
+        },
+        {
+          "slug": "relojes",
+          "label": "Relojes y wearables",
+          "count": 18,
+          "family": "componente"
+        },
+        {
+          "slug": "monitores",
+          "label": "Monitores",
+          "count": 15,
+          "family": "monitor"
+        },
+        {
+          "slug": "punto-venta",
+          "label": "Punto de venta",
+          "count": 15,
+          "family": "impresora"
+        },
+        {
+          "slug": "ups",
+          "label": "UPS",
+          "count": 15,
+          "family": "ups"
+        },
+        {
+          "slug": "cargadores",
+          "label": "Cargadores y power banks",
+          "count": 14,
+          "family": "ebm"
+        },
+        {
+          "slug": "combos",
+          "label": "Combos teclado y mouse",
+          "count": 14,
+          "family": "teclado"
+        },
+        {
+          "slug": "componentes-pc",
+          "label": "Componentes de PC",
+          "count": 14,
+          "family": "componente"
+        },
+        {
+          "slug": "laptops",
+          "label": "Laptops y tablets",
+          "count": 13,
+          "family": "portatil"
+        },
+        {
+          "slug": "mouse-pads",
+          "label": "Mouse pads",
+          "count": 13,
+          "family": "mouse"
+        },
+        {
+          "slug": "camaras",
+          "label": "Cámaras y timbres",
+          "count": 12,
+          "family": "camara"
+        },
+        {
+          "slug": "redes",
+          "label": "Redes",
+          "count": 11,
+          "family": "red"
+        },
+        {
+          "slug": "discos-ssd",
+          "label": "Discos y SSD",
+          "count": 10,
+          "family": "almacenamiento"
+        },
+        {
+          "slug": "gaming",
+          "label": "Gaming",
+          "count": 9,
+          "family": "componente"
+        },
+        {
+          "slug": "pendrives",
+          "label": "Pendrives y memorias",
+          "count": 8,
+          "family": "almacenamiento"
+        },
+        {
+          "slug": "memorias-ram",
+          "label": "Memorias RAM",
+          "count": 7,
+          "family": "memoria"
+        },
+        {
+          "slug": "hogar-inteligente",
+          "label": "Hogar inteligente",
+          "count": 6,
+          "family": "componente"
+        },
+        {
+          "slug": "pdu",
+          "label": "PDU y regletas",
+          "count": 5,
+          "family": "pdu"
+        },
+        {
+          "slug": "energia-portatil",
+          "label": "Energía portátil y solar",
+          "count": 4,
+          "family": "ebm"
+        },
+        {
+          "slug": "microfonos",
+          "label": "Micrófonos",
+          "count": 4,
+          "family": "audio"
+        },
+        {
+          "slug": "mini-pc-aio",
+          "label": "Mini PC y All-in-One",
+          "count": 4,
+          "family": "componente"
+        },
+        {
+          "slug": "proyectores",
+          "label": "Proyectores",
+          "count": 4,
+          "family": "monitor"
+        },
+        {
+          "slug": "accesorios-ups",
+          "label": "Accesorios UPS",
+          "count": 2,
+          "family": "ups"
+        },
+        {
+          "slug": "gestion-red-ups",
+          "label": "Gestión y red UPS",
+          "count": 1,
+          "family": "red"
+        }
+      ]
+    }
+  ],
+  "marcas": [
+    {
+      "name": "Havit",
+      "count": 166
+    },
+    {
+      "name": "Logitech",
+      "count": 82
+    },
+    {
+      "name": "HP",
+      "count": 56
+    },
+    {
+      "name": "STC",
+      "count": 54
+    },
+    {
+      "name": "Klip Xtreme",
+      "count": 41
+    },
+    {
+      "name": "Targus",
+      "count": 40
+    },
+    {
+      "name": "Xtech",
+      "count": 37
+    },
+    {
+      "name": "Canon",
+      "count": 27
+    },
+    {
+      "name": "Epson",
+      "count": 23
+    },
+    {
+      "name": "Redragon",
+      "count": 18
+    },
+    {
+      "name": "SAT",
+      "count": 17
+    },
+    {
+      "name": "Nexxt",
+      "count": 16
+    },
+    {
+      "name": "APC",
+      "count": 14
+    },
+    {
+      "name": "Eaton / Tripp Lite",
+      "count": 12
+    },
+    {
+      "name": "Eaton",
+      "count": 11
+    },
+    {
+      "name": "Kingston",
+      "count": 11
+    },
+    {
+      "name": "ASUS",
+      "count": 9
+    },
+    {
+      "name": "Primus",
+      "count": 9
+    },
+    {
+      "name": "Acer",
+      "count": 8
+    },
+    {
+      "name": "Aerocool",
+      "count": 7
+    },
+    {
+      "name": "Forza",
+      "count": 7
+    },
+    {
+      "name": "Skullcandy",
+      "count": 7
+    },
+    {
+      "name": "Hikvision",
+      "count": 6
+    },
+    {
+      "name": "MSI",
+      "count": 6
+    },
+    {
+      "name": "Bluetti",
+      "count": 4
+    },
+    {
+      "name": "TP-Link",
+      "count": 4
+    },
+    {
+      "name": "Amazon",
+      "count": 3
+    },
+    {
+      "name": "Linksys",
+      "count": 3
+    },
+    {
+      "name": "AOC",
+      "count": 2
+    },
+    {
+      "name": "Dell",
+      "count": 2
+    },
+    {
+      "name": "SmartBitt",
+      "count": 2
+    },
+    {
+      "name": "Xerox",
+      "count": 2
+    },
+    {
+      "name": "ASRock",
+      "count": 1
+    },
+    {
+      "name": "Brother",
+      "count": 1
+    },
+    {
+      "name": "Forge",
+      "count": 1
+    },
+    {
+      "name": "Lenovo",
+      "count": 1
+    },
+    {
+      "name": "Nintendo",
+      "count": 1
+    },
+    {
+      "name": "Sony",
+      "count": 1
+    },
+    {
+      "name": "Toshiba",
+      "count": 1
+    }
+  ],
+  "destacados": {
+    "energia": [
+      {
+        "id": "pdu3v6l2130",
+        "sku": "PDU3V6L2130",
+        "brand": "Eaton / Tripp Lite",
+        "title": "PDU Básica Trifásica 30 A",
+        "fullName": "PDU Básica Trifásica 30 A",
+        "linea": "energia",
+        "tipo": "pdu",
+        "tipoLabel": "PDU y regletas",
+        "family": "pdu",
+        "specs": [
+          {
+            "key": "corriente",
+            "label": "Corriente",
+            "value": "30 A"
+          },
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "208/120 V"
+          },
+          {
+            "key": "tomas",
+            "label": "Tomas",
+            "value": "48"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "0U"
+          },
+          {
+            "key": "orientacion",
+            "label": "Orientación",
+            "value": "Vertical"
+          },
+          {
+            "key": "fase",
+            "label": "Fase",
+            "value": "Trifásica"
+          },
+          {
+            "key": "tipo",
+            "label": "Tipo",
+            "value": "Básica"
+          }
+        ],
+        "chips": [
+          "30 A",
+          "208/120 V",
+          "48 tomas",
+          "Básica"
+        ],
+        "source": "PDU básica trifásica 30A 208/120V vertical 0U; L21-30P; 48 tomas (36 C13, 6 C19, 6 5-15/20R)."
+      },
+      {
+        "id": "pdumh15at",
+        "sku": "PDUMH15AT",
+        "brand": "Eaton / Tripp Lite",
+        "title": "PDU ATS 15 A 120 V",
+        "fullName": "PDU ATS 15 A 120 V",
+        "linea": "energia",
+        "tipo": "pdu",
+        "tipoLabel": "PDU y regletas",
+        "family": "pdu",
+        "specs": [
+          {
+            "key": "corriente",
+            "label": "Corriente",
+            "value": "15 A"
+          },
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "120 V"
+          },
+          {
+            "key": "tomas",
+            "label": "Tomas",
+            "value": "8"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "1U"
+          },
+          {
+            "key": "orientacion",
+            "label": "Orientación",
+            "value": "Horizontal"
+          },
+          {
+            "key": "fase",
+            "label": "Fase",
+            "value": "Monofásica"
+          },
+          {
+            "key": "tipo",
+            "label": "Tipo",
+            "value": "ATS"
+          }
+        ],
+        "chips": [
+          "15 A",
+          "120 V",
+          "8 tomas",
+          "ATS"
+        ],
+        "source": "PDU ATS 15A 120V — PDU ATS monofásico 15A 120V horizontal 1U; 2× 5-15P; (8) 5-15R."
+      },
+      {
+        "id": "9px11kg2",
+        "sku": "9PX11KG2",
+        "brand": "Eaton",
+        "title": "UPS 9PX Gen2 11 kVA",
+        "fullName": "UPS 9PX Gen2 11 kVA",
+        "linea": "energia",
+        "tipo": "ups",
+        "tipoLabel": "UPS",
+        "family": "ups",
+        "specs": [
+          {
+            "key": "potencia_va",
+            "label": "Potencia",
+            "value": "11.000 VA"
+          },
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "208 V"
+          },
+          {
+            "key": "topologia",
+            "label": "Topología",
+            "value": "Online doble conversión"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "4U"
+          },
+          {
+            "key": "potencia_w",
+            "label": "Potencia real",
+            "value": "11.000 W"
+          },
+          {
+            "key": "ebm",
+            "label": "Bancos EBM",
+            "value": "12"
+          }
+        ],
+        "chips": [
+          "11.000 VA",
+          "208 V",
+          "Online",
+          "4U"
+        ],
+        "source": "UPS 9PX Gen2 11kVA — UPS 9PX Gen2 11000VA/11000W rack/torre; online doble conversión; Hardwired 208 V; hasta 12 EBM; 4U."
+      },
+      {
+        "id": "9px1500rt",
+        "sku": "9PX1500RT",
+        "brand": "Eaton",
+        "title": "UPS 9PX 1500 VA",
+        "fullName": "UPS 9PX 1500 VA",
+        "linea": "energia",
+        "tipo": "ups",
+        "tipoLabel": "UPS",
+        "family": "ups",
+        "specs": [
+          {
+            "key": "potencia_va",
+            "label": "Potencia",
+            "value": "1.500 VA"
+          },
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "120 V"
+          },
+          {
+            "key": "topologia",
+            "label": "Topología",
+            "value": "Online doble conversión"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "2U"
+          },
+          {
+            "key": "tomas",
+            "label": "Tomas",
+            "value": "8"
+          },
+          {
+            "key": "ebm",
+            "label": "Bancos EBM",
+            "value": "4"
+          }
+        ],
+        "chips": [
+          "1.500 VA",
+          "120 V",
+          "Online",
+          "2U"
+        ],
+        "source": "UPS 9PX 1500VA — UPS online doble conversión rack/torre; entrada 5-15P; (8) 5-15R 120 V; VRLA; hasta 4 EBM; 2U; bypass interno."
+      },
+      {
+        "id": "9pxebm180rtg2",
+        "sku": "9PXEBM180RTG2",
+        "brand": "Eaton",
+        "title": "EBM 180 V Gen2",
+        "fullName": "EBM 180 V Gen2",
+        "linea": "energia",
+        "tipo": "bancos-baterias",
+        "tipoLabel": "Bancos de baterías",
+        "family": "ebm",
+        "specs": [
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "180 V"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "3U"
+          }
+        ],
+        "chips": [
+          "180 V",
+          "3U"
+        ],
+        "source": "EBM 180V Gen2 — Banco EBM externo 180 V para 9PX6KG2; VRLA hot-swap; 3U."
+      },
+      {
+        "id": "9pxebm240rtg2",
+        "sku": "9PXEBM240RTG2",
+        "brand": "Eaton",
+        "title": "EBM 240 V Gen2",
+        "fullName": "EBM 240 V Gen2",
+        "linea": "energia",
+        "tipo": "bancos-baterias",
+        "tipoLabel": "Bancos de baterías",
+        "family": "ebm",
+        "specs": [
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "240 V"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "3U"
+          }
+        ],
+        "chips": [
+          "240 V",
+          "3U"
+        ],
+        "source": "EBM 240V Gen2 — Banco EBM externo 240 V 9PX Gen2; VRLA hot-swap; 3U; compatible con 9PX11KG2."
+      },
+      {
+        "id": "9pxtfmr11g2",
+        "sku": "9PXTFMR11G2",
+        "brand": "Eaton",
+        "title": "Transformador 120 V Gen2",
+        "fullName": "Transformador 120 V Gen2",
+        "linea": "energia",
+        "tipo": "accesorios-ups",
+        "tipoLabel": "Accesorios UPS",
+        "family": "ups",
+        "specs": [
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "120 V"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "3U"
+          }
+        ],
+        "chips": [
+          "120 V",
+          "3U"
+        ],
+        "source": "Transformador 120V Gen2 — Transformador reductor de aislamiento 120 V 9PX Gen2; (8) 5-20R + (2) L14-30R; 3U."
+      },
+      {
+        "id": "9pxppdm2g2",
+        "sku": "9PXPPDM2G2",
+        "brand": "Eaton",
+        "title": "Bypass de Mantenimiento Gen2",
+        "fullName": "Bypass de Mantenimiento Gen2",
+        "linea": "energia",
+        "tipo": "accesorios-ups",
+        "tipoLabel": "Accesorios UPS",
+        "family": "ups",
+        "specs": [
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "3U"
+          }
+        ],
+        "chips": [
+          "3U"
+        ],
+        "source": "Bypass de Mantenimiento Gen2 — Módulo de Bypass de Mantenimiento 9PX Gen2; Hardwired; 3U."
+      }
+    ],
+    "fibra": [
+      {
+        "id": "stc-fo-pcsasasm115w",
+        "sku": "STC-FO-PCSASASM115W",
+        "brand": "STC",
+        "title": "Patch Cord SC/APC–SC/APC 1.5 m",
+        "fullName": "Patch Cord SC/APC–SC/APC 1.5 m Blanco",
+        "linea": "fibra",
+        "tipo": "patch-cords",
+        "tipoLabel": "Patch cords",
+        "family": "patchcord",
+        "specs": [
+          {
+            "key": "conector",
+            "label": "Conectores",
+            "value": "SC/APC"
+          },
+          {
+            "key": "longitud",
+            "label": "Longitud",
+            "value": "1,5 m"
+          },
+          {
+            "key": "tipo_fibra",
+            "label": "Tipo de fibra",
+            "value": "G657A2"
+          },
+          {
+            "key": "cubierta",
+            "label": "Cubierta",
+            "value": "LSZH"
+          },
+          {
+            "key": "modo",
+            "label": "Modo",
+            "value": "Simplex"
+          },
+          {
+            "key": "diametro",
+            "label": "Diámetro",
+            "value": "2,0 mm"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Blanco"
+          }
+        ],
+        "chips": [
+          "SC/APC",
+          "1,5 m",
+          "G657A2"
+        ],
+        "color": "Blanco",
+        "source": "Patch Cord SC/APC–SC/APC 1.5M Blanco — SC/APC–SC/APC, G657A2, LSZH, Simplex, 1.5M, 2.0mm, blanco."
+      },
+      {
+        "id": "stc-fo-pcsasasm115y",
+        "sku": "STC-FO-PCSASASM115Y",
+        "brand": "STC",
+        "title": "Patch Cord SC/APC–SC/APC 1.5 m",
+        "fullName": "Patch Cord SC/APC–SC/APC 1.5 m Amarillo",
+        "linea": "fibra",
+        "tipo": "patch-cords",
+        "tipoLabel": "Patch cords",
+        "family": "patchcord",
+        "specs": [
+          {
+            "key": "conector",
+            "label": "Conectores",
+            "value": "SC/APC"
+          },
+          {
+            "key": "longitud",
+            "label": "Longitud",
+            "value": "1,5 m"
+          },
+          {
+            "key": "tipo_fibra",
+            "label": "Tipo de fibra",
+            "value": "G657A2"
+          },
+          {
+            "key": "cubierta",
+            "label": "Cubierta",
+            "value": "LSZH"
+          },
+          {
+            "key": "modo",
+            "label": "Modo",
+            "value": "Simplex"
+          },
+          {
+            "key": "diametro",
+            "label": "Diámetro",
+            "value": "3,0 mm"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Amarillo"
+          }
+        ],
+        "chips": [
+          "SC/APC",
+          "1,5 m",
+          "G657A2"
+        ],
+        "color": "Amarillo",
+        "source": "Patch Cord SC/APC–SC/APC 1.5M Amarillo — SC/APC–SC/APC, G657A2, LSZH, Simplex, 1.5M, 3.0mm, amarillo."
+      },
+      {
+        "id": "stc-fo-dc1f01km1bep",
+        "sku": "STC-FO-DC1F01KM1BEP",
+        "brand": "STC",
+        "title": "Cable Drop 1 FO Easy Pull",
+        "fullName": "Cable Drop 1 FO Easy Pull",
+        "linea": "fibra",
+        "tipo": "cables-drop",
+        "tipoLabel": "Cables drop",
+        "family": "carrete",
+        "specs": [
+          {
+            "key": "fibras",
+            "label": "Fibras",
+            "value": "1"
+          },
+          {
+            "key": "tipo_fibra",
+            "label": "Tipo de fibra",
+            "value": "G657A2"
+          },
+          {
+            "key": "cubierta",
+            "label": "Cubierta",
+            "value": "LSZH"
+          },
+          {
+            "key": "longitud",
+            "label": "Longitud",
+            "value": "1 km"
+          },
+          {
+            "key": "variante",
+            "label": "Variante",
+            "value": "Easy pull"
+          }
+        ],
+        "chips": [
+          "1 FO",
+          "G657A2",
+          "1 km",
+          "LSZH"
+        ],
+        "source": "Cable Drop 1FO Easy Pull — Cable Drop 1FO, 2FRP, G657A2, mensajero acero, LSHZ, 1KM, easy pull."
+      },
+      {
+        "id": "stc-fo-dc2f01km1bep",
+        "sku": "STC-FO-DC2F01KM1BEP",
+        "brand": "STC",
+        "title": "Cable Drop 2 FO Easy Pull",
+        "fullName": "Cable Drop 2 FO Easy Pull",
+        "linea": "fibra",
+        "tipo": "cables-drop",
+        "tipoLabel": "Cables drop",
+        "family": "carrete",
+        "specs": [
+          {
+            "key": "fibras",
+            "label": "Fibras",
+            "value": "2"
+          },
+          {
+            "key": "tipo_fibra",
+            "label": "Tipo de fibra",
+            "value": "G657A2"
+          },
+          {
+            "key": "cubierta",
+            "label": "Cubierta",
+            "value": "LSZH"
+          },
+          {
+            "key": "longitud",
+            "label": "Longitud",
+            "value": "1 km"
+          },
+          {
+            "key": "variante",
+            "label": "Variante",
+            "value": "Easy pull"
+          }
+        ],
+        "chips": [
+          "2 FO",
+          "G657A2",
+          "1 km",
+          "LSZH"
+        ],
+        "source": "Cable Drop 2FO Easy Pull — Cable Drop 2FO, 2FRP, G657A2, mensajero acero, LSHZ, 1KM, easy pull."
+      },
+      {
+        "id": "stc-fo-adss48fm1s84k",
+        "sku": "STC-FO-ADSS48FM1S84K",
+        "brand": "STC",
+        "title": "Cable ADSS 48 FO",
+        "fullName": "Cable ADSS 48 FO",
+        "linea": "fibra",
+        "tipo": "cables-aereos",
+        "tipoLabel": "Cables aéreos",
+        "family": "carrete",
+        "specs": [
+          {
+            "key": "fibras",
+            "label": "Fibras",
+            "value": "48"
+          },
+          {
+            "key": "tipo_fibra",
+            "label": "Tipo de fibra",
+            "value": "G652D"
+          },
+          {
+            "key": "vano",
+            "label": "Vano (span)",
+            "value": "80 m"
+          }
+        ],
+        "chips": [
+          "48 FO",
+          "G652D",
+          "80 m"
+        ],
+        "source": "Cable ADSS 48FO, G652D, span 80 m, 4KMS."
+      },
+      {
+        "id": "stc-fo-asu12fm1s84k",
+        "sku": "STC-FO-ASU12FM1S84K",
+        "brand": "STC",
+        "title": "Cable ASU 12 FO",
+        "fullName": "Cable ASU 12 FO",
+        "linea": "fibra",
+        "tipo": "cables-aereos",
+        "tipoLabel": "Cables aéreos",
+        "family": "carrete",
+        "specs": [
+          {
+            "key": "fibras",
+            "label": "Fibras",
+            "value": "12"
+          },
+          {
+            "key": "tipo_fibra",
+            "label": "Tipo de fibra",
+            "value": "G652D"
+          },
+          {
+            "key": "vano",
+            "label": "Vano (span)",
+            "value": "80 m"
+          }
+        ],
+        "chips": [
+          "12 FO",
+          "G652D",
+          "80 m"
+        ],
+        "source": "Cable ASU 12FO, G652D, span 80 m, 4KMS."
+      },
+      {
+        "id": "stc-fo-odf12apcm1",
+        "sku": "STC-FO-ODF12APCM1",
+        "brand": "STC",
+        "title": "ODF 12 puertos SC/APC",
+        "fullName": "ODF 12 puertos SC/APC",
+        "linea": "fibra",
+        "tipo": "odf-paneles",
+        "tipoLabel": "ODF y paneles",
+        "family": "caja",
+        "specs": [
+          {
+            "key": "puertos",
+            "label": "Puertos",
+            "value": "12"
+          },
+          {
+            "key": "conector",
+            "label": "Conectores",
+            "value": "SC/APC"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "1U"
+          }
+        ],
+        "chips": [
+          "12 puertos",
+          "SC/APC",
+          "1U"
+        ],
+        "source": "ODF 12 puertos SC/APC — ODF 19\" 1U, acople frontal, 12 puertos SC/APC."
+      },
+      {
+        "id": "stc-fo-odf24apcm1",
+        "sku": "STC-FO-ODF24APCM1",
+        "brand": "STC",
+        "title": "ODF 24 puertos SC/APC",
+        "fullName": "ODF 24 puertos SC/APC",
+        "linea": "fibra",
+        "tipo": "odf-paneles",
+        "tipoLabel": "ODF y paneles",
+        "family": "caja",
+        "specs": [
+          {
+            "key": "puertos",
+            "label": "Puertos",
+            "value": "24"
+          },
+          {
+            "key": "conector",
+            "label": "Conectores",
+            "value": "SC/APC"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "1U"
+          }
+        ],
+        "chips": [
+          "24 puertos",
+          "SC/APC",
+          "1U"
+        ],
+        "source": "ODF 24 puertos SC/APC — ODF 19\" 1U, acople frontal, 24 puertos SC/APC."
+      }
+    ],
+    "tecnologia": [
+      {
+        "id": "ldc15250-7427blk-pus",
+        "sku": "LDC15250-7427BLK-PUS",
+        "brand": "Dell",
+        "title": "Laptop 15 DC15250 Core™ i7-1355U 512 GB SSD 16 GB 15.6\"",
+        "fullName": "15 DC15250 Core™ i7-1355U 512 GB SSD 16 GB 15.6\" (1920x1080) WIN11 Carbon Black",
+        "linea": "tecnologia",
+        "tipo": "laptops",
+        "tipoLabel": "Laptops y tablets",
+        "family": "portatil",
+        "specs": [
+          {
+            "key": "pantalla",
+            "label": "Pantalla",
+            "value": "15,6\""
+          },
+          {
+            "key": "procesador",
+            "label": "Procesador",
+            "value": "Core i7-1355U"
+          },
+          {
+            "key": "ram",
+            "label": "Memoria RAM",
+            "value": "16 GB"
+          },
+          {
+            "key": "almacenamiento",
+            "label": "Almacenamiento",
+            "value": "512 GB SSD"
+          },
+          {
+            "key": "resolucion",
+            "label": "Resolución",
+            "value": "Full HD"
+          },
+          {
+            "key": "so",
+            "label": "Sistema operativo",
+            "value": "Windows 11"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Negro"
+          }
+        ],
+        "chips": [
+          "15,6\"",
+          "Core i7",
+          "16 GB",
+          "512 GB SSD"
+        ],
+        "color": "Negro",
+        "source": "Dell 15 DC15250 Core™ i7-1355U 512GB SSD 16GB 15.6\" (1920x1080) WIN11 CARBON BLACK"
+      },
+      {
+        "id": "nxjjhaa003",
+        "sku": "NXJJHAA003",
+        "brand": "Acer",
+        "title": "Laptop Aspire Go 15.6\" FHD AMD Ryzen 7 7730U",
+        "fullName": "Laptop Aspire Go 15.6\" FHD AMD Ryzen 7 7730U, AMD Radeon Graphics 16 GB DDR4 512 GB SSD",
+        "linea": "tecnologia",
+        "tipo": "laptops",
+        "tipoLabel": "Laptops y tablets",
+        "family": "portatil",
+        "specs": [
+          {
+            "key": "pantalla",
+            "label": "Pantalla",
+            "value": "15,6\""
+          },
+          {
+            "key": "procesador",
+            "label": "Procesador",
+            "value": "Ryzen 7 7730U"
+          },
+          {
+            "key": "ram",
+            "label": "Memoria RAM",
+            "value": "16 GB"
+          },
+          {
+            "key": "almacenamiento",
+            "label": "Almacenamiento",
+            "value": "512 GB SSD"
+          },
+          {
+            "key": "resolucion",
+            "label": "Resolución",
+            "value": "Full HD"
+          },
+          {
+            "key": "tipo_ram",
+            "label": "Tipo de RAM",
+            "value": "DDR4"
+          },
+          {
+            "key": "gpu",
+            "label": "Gráficos",
+            "value": "Radeon Graphics"
+          }
+        ],
+        "chips": [
+          "15,6\"",
+          "Ryzen 7",
+          "16 GB",
+          "512 GB SSD"
+        ],
+        "source": "ACER LAPTOP ASPIRE GO 15.6\" FHD AMD RYZEN 7 7730U, AMD RADEON GRAPHICS 16GB DDR4 512GB SSD"
+      },
+      {
+        "id": "k621wrgb-sp",
+        "sku": "K621WRGB-SP",
+        "brand": "Redragon",
+        "title": "Horus TKL - Teclado Gaming Mecánico, RGB, Esp",
+        "fullName": "Horus TKL - Teclado Gaming Mecánico, RGB, Esp, Blanco",
+        "linea": "tecnologia",
+        "tipo": "teclados",
+        "tipoLabel": "Teclados",
+        "family": "teclado",
+        "specs": [
+          {
+            "key": "idioma",
+            "label": "Idioma",
+            "value": "Español"
+          },
+          {
+            "key": "tipo",
+            "label": "Tipo",
+            "value": "Mecánico"
+          },
+          {
+            "key": "retroiluminacion",
+            "label": "Retroiluminación",
+            "value": "RGB"
+          },
+          {
+            "key": "formato",
+            "label": "Formato",
+            "value": "TKL"
+          },
+          {
+            "key": "uso",
+            "label": "Uso",
+            "value": "Gaming"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Blanco"
+          }
+        ],
+        "chips": [
+          "Español",
+          "RGB",
+          "Mecánico"
+        ],
+        "color": "Blanco",
+        "source": "REDRAGON HORUS TKL - TECLADO GAMING MECANICO, RGB, ESP, BLANCO"
+      },
+      {
+        "id": "ap9562",
+        "sku": "AP9562",
+        "brand": "APC",
+        "title": "Unidad PDU para Rack Básica",
+        "fullName": "Unidad PDU para Rack Básica, 1U, 15 A 120 V, (10) 5-15",
+        "linea": "tecnologia",
+        "tipo": "pdu",
+        "tipoLabel": "PDU y regletas",
+        "family": "pdu",
+        "specs": [
+          {
+            "key": "corriente",
+            "label": "Corriente",
+            "value": "15 A"
+          },
+          {
+            "key": "voltaje",
+            "label": "Voltaje",
+            "value": "120 V"
+          },
+          {
+            "key": "tomas",
+            "label": "Tomas",
+            "value": "10"
+          },
+          {
+            "key": "rack",
+            "label": "Montaje en rack",
+            "value": "1U"
+          },
+          {
+            "key": "tipo",
+            "label": "Tipo",
+            "value": "Básica"
+          }
+        ],
+        "chips": [
+          "15 A",
+          "120 V",
+          "10 tomas",
+          "Básica"
+        ],
+        "source": "APC UNIDAD PDU PARA RACK BASICA, 1U, 15A 120V, (10) 5-15"
+      },
+      {
+        "id": "c11cl43301",
+        "sku": "C11CL43301",
+        "brand": "Epson",
+        "title": "Impresora Ecotank L6370 Multifuncional Color Printer With",
+        "fullName": "Impresora Ecotank L6370 Multifuncional Color Printer With WIFI And Duplex Printing",
+        "linea": "tecnologia",
+        "tipo": "impresoras",
+        "tipoLabel": "Impresoras",
+        "family": "impresora",
+        "specs": [
+          {
+            "key": "funcion",
+            "label": "Función",
+            "value": "Multifunción"
+          },
+          {
+            "key": "tecnologia",
+            "label": "Tecnología",
+            "value": "Tinta"
+          },
+          {
+            "key": "impresion",
+            "label": "Impresión",
+            "value": "Color"
+          },
+          {
+            "key": "wifi",
+            "label": "Wi-Fi",
+            "value": "Sí"
+          },
+          {
+            "key": "duplex",
+            "label": "Dúplex",
+            "value": "Sí"
+          }
+        ],
+        "chips": [
+          "Multifunción",
+          "Tinta",
+          "Color",
+          "Wi-Fi"
+        ],
+        "source": "EPSON IMPRESORA ECOTANK L6370 MULTIFUNCIONAL COLOR PRINTER WITH WIFI AND DUPLEX PRINTING"
+      },
+      {
+        "id": "hdtca10xr3aa",
+        "sku": "HDTCA10XR3AA",
+        "brand": "Toshiba",
+        "title": "Disco Duro Externo",
+        "fullName": "Disco Duro Externo, Canvio Advance 1 TB - USB 3.0, Rojo",
+        "linea": "tecnologia",
+        "tipo": "discos-ssd",
+        "tipoLabel": "Discos y SSD",
+        "family": "almacenamiento",
+        "specs": [
+          {
+            "key": "capacidad",
+            "label": "Capacidad",
+            "value": "1 TB"
+          },
+          {
+            "key": "tecnologia",
+            "label": "Tecnología",
+            "value": "HDD"
+          },
+          {
+            "key": "formato",
+            "label": "Formato",
+            "value": "Externo"
+          },
+          {
+            "key": "interfaz",
+            "label": "Interfaz",
+            "value": "USB 3.0"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Rojo"
+          }
+        ],
+        "chips": [
+          "1 TB",
+          "HDD",
+          "Externo",
+          "USB 3.0"
+        ],
+        "color": "Rojo",
+        "source": "TOSHIBA DISCO DURO EXTERNO, CANVIO ADVANCE 1TB - USB 3.0, ROJO"
+      },
+      {
+        "id": "xtm-310gn",
+        "sku": "XTM-310GN",
+        "brand": "Xtech",
+        "title": "Mouse Óptico Inalámbrico de 4 Botones 2.4GZ 16000 Dpi",
+        "fullName": "Mouse Xtech Óptico Inalámbrico de 4 Botones 2.4GZ 16000 Dpi Verde",
+        "linea": "tecnologia",
+        "tipo": "mouse",
+        "tipoLabel": "Mouse",
+        "family": "mouse",
+        "specs": [
+          {
+            "key": "conexion",
+            "label": "Conexión",
+            "value": "Inalámbrico"
+          },
+          {
+            "key": "botones",
+            "label": "Botones",
+            "value": "4"
+          },
+          {
+            "key": "dpi",
+            "label": "DPI",
+            "value": "16000"
+          },
+          {
+            "key": "sensor",
+            "label": "Sensor",
+            "value": "Óptico"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Verde"
+          }
+        ],
+        "chips": [
+          "Inalámbrico",
+          "4 botones",
+          "16000 DPI",
+          "Óptico"
+        ],
+        "color": "Verde",
+        "source": "MOUSE XTECH OPTICO INALAMBRICO DE 4 BOTONES 2.4GZ 16000 DPI VERDE"
+      },
+      {
+        "id": "xtm-315gy",
+        "sku": "XTM-315GY",
+        "brand": "Xtech",
+        "title": "Mouse Óptico Wis 2.4 GHz 4-BOTONES 1600 DPI",
+        "fullName": "Mouse Óptico Wis 2.4 GHz 4-BOTONES 1600 DPI Gris",
+        "linea": "tecnologia",
+        "tipo": "mouse",
+        "tipoLabel": "Mouse",
+        "family": "mouse",
+        "specs": [
+          {
+            "key": "conexion",
+            "label": "Conexión",
+            "value": "Inalámbrico"
+          },
+          {
+            "key": "botones",
+            "label": "Botones",
+            "value": "4"
+          },
+          {
+            "key": "dpi",
+            "label": "DPI",
+            "value": "1600"
+          },
+          {
+            "key": "sensor",
+            "label": "Sensor",
+            "value": "Óptico"
+          },
+          {
+            "key": "color",
+            "label": "Color",
+            "value": "Gris"
+          }
+        ],
+        "chips": [
+          "Inalámbrico",
+          "4 botones",
+          "1600 DPI",
+          "Óptico"
+        ],
+        "color": "Gris",
+        "source": "MOUSE OPTICO WIS 2.4 GHz 4-BOTONES 1600DPI GRIS"
+      }
+    ]
+  }
+}

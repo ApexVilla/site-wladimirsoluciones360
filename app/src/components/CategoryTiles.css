@@ -1,0 +1,16 @@
+/* Estilos de CategoryTiles (archivo propio para no usar <style> inline: compatible con CSP sin unsafe-inline). */
+.ct-persp{perspective:1200px}
+.ct-tile{--rx:0deg;--ry:0deg;position:relative;display:grid;grid-template-rows:auto 1fr auto;min-height:26rem;overflow:hidden;padding:1.1rem 1.25rem 1.25rem;border-radius:1.25rem;border:1px solid rgba(169,184,204,.18);background:linear-gradient(160deg,#0f2a4d,#07142a 70%);transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .2s ease-out,border-color .2s,box-shadow .2s;text-decoration:none;color:#fff}
+.ct-tile:hover{border-color:color-mix(in srgb,var(--acc) 55%,transparent);box-shadow:0 30px 60px -30px color-mix(in srgb,var(--acc) 40%,transparent)}
+.ct-tile:focus-visible{outline-width:3px;outline-offset:3px;border-color:var(--acc)}
+.ct-bg{position:absolute;inset:0;transform:translateZ(0);background:radial-gradient(70% 55% at 50% 45%,color-mix(in srgb,var(--acc) 20%,transparent),transparent 70%)}
+.ct-num{position:absolute;right:.9rem;top:.2rem;font:800 7.5rem/1 "Big Shoulders Display",Impact,sans-serif;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--acc) 55%,transparent);transform:translateZ(90px);pointer-events:none;z-index:3}
+.ct-top{position:relative;z-index:1;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);transform:translateZ(40px)}
+.ct-art{position:relative;z-index:1;display:block;min-height:10.5rem;margin:.6rem 0;transform:translateZ(60px)}
+.ct-art svg{-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 60%,transparent 100%);position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ct-text{position:relative;z-index:2;display:grid;gap:.35rem;transform:translateZ(45px)}
+.ct-title{font-size:2.3rem;font-weight:800;line-height:1;text-transform:uppercase}
+.ct-blurb{color:var(--mist,#A9B8CC);font-size:.92rem;line-height:1.4}
+.ct-cta{display:inline-flex;align-items:center;gap:.4rem;margin-top:.3rem;font-weight:600;color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.ct-tile{transform:none!important}.ct-tile>*{transform:none!important}}
+@media (hover:none),(pointer:coarse){.ct-tile{transform:none}}

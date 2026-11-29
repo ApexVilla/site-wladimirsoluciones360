@@ -2,27 +2,42 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Tokens (ver tailwind.config.js). Reglas de contraste:
+ * - gold / cyan / led puros SOLO sobre ink/navy (≥ 6.8:1).
+ * - Texto de color sobre blanco/paper: gold-t, cyan-t, led-t (≥ 5.5:1).
+ * - Foco: dorado claro sobre oscuro; navy sobre claro (el dorado no llega a 3:1 en paper).
+ */
 :root {
+  --ink: #050e1c;
   --navy: #0b1f3a;
   --navy-light: #143055;
   --gold: #c9a227;
   --gold-light: #e0bd4f;
+  --gold-t: #7a5f0a;
+  --cyan: #3cd6e8;
+  --cyan-t: #0a6577;
+  --led: #4ade9a;
+  --led-t: #0b6b43;
   --surface: #f4f6f9;
+  --paper: #f4f6f9;
+  --body: #34455e;
+  --mist: #a9b8cc;
   color-scheme: light;
 }
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  @apply bg-white text-navy font-body antialiased;
+  @apply bg-white font-body text-navy antialiased;
 }
 
 h1,
 h2,
-h3,
-h4 {
+h3 {
   @apply font-display;
 }
 
@@ -30,29 +45,73 @@ h4 {
   background: rgba(201, 162, 39, 0.35);
 }
 
-.btn-gold {
-  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gold px-6 py-3 font-display font-semibold text-navy transition duration-300;
-  box-shadow: 0 10px 28px -12px rgba(201, 162, 39, 0.55);
+/* Foco visible por defecto: navy sobre claro. Dentro de .on-dark, dorado claro. */
+:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+.on-dark :focus-visible,
+.section-dark :focus-visible {
+  outline-color: var(--gold-light);
 }
 
-.btn-gold:hover {
-  @apply bg-gold-light -translate-y-0.5;
-}
+@layer components {
+  .btn-gold {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gold px-6 py-3 font-body font-semibold text-ink transition duration-200;
+    box-shadow: 0 10px 28px -12px rgba(201, 162, 39, 0.55);
+  }
+  .btn-gold:hover {
+    @apply -translate-y-0.5 bg-gold-light;
+  }
 
-.btn-gold:focus-visible {
-  @apply outline outline-2 outline-offset-2 outline-gold;
-}
+  /* Solo sobre fondo oscuro. */
+  .btn-outline-gold {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border-2 border-gold/80 px-6 py-3 font-body font-semibold text-gold-light transition duration-200;
+  }
+  .btn-outline-gold:hover {
+    @apply -translate-y-0.5 border-gold bg-gold/10;
+  }
 
-.btn-outline-gold {
-  @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gold/80 px-6 py-3 font-display font-semibold text-gold transition duration-300;
-}
+  .btn-navy {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-navy px-5 py-3 font-body font-semibold text-white transition duration-200;
+  }
+  .btn-navy:hover {
+    @apply bg-navy-light;
+  }
 
-.btn-outline-gold:hover {
-  @apply border-gold bg-gold/10 -translate-y-0.5;
-}
+  .btn-ghost {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-navy/20 bg-white px-5 py-3 font-body font-semibold text-navy transition duration-200;
+  }
+  .btn-ghost:hover {
+    @apply border-navy/40 bg-paper;
+  }
 
-.btn-outline-gold:focus-visible {
-  @apply outline outline-2 outline-offset-2 outline-gold;
+  /* Etiqueta técnica (SKU, kicker, chips). */
+  .kicker {
+    @apply font-mono text-[0.78rem] font-medium uppercase tracking-[0.18em];
+  }
+  .chip {
+    @apply inline-flex items-center rounded-md border border-navy/15 bg-paper px-2 py-0.5 font-mono text-[0.78rem] font-medium text-body;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-white/25 bg-white/10 px-4 py-3 text-white placeholder:text-white/60 focus:border-gold-light focus:outline-none focus:ring-2 focus:ring-gold-light/50;
+  }
+  .field option {
+    color: #0b1f3a;
+  }
+
+  .field-light {
+    @apply w-full rounded-xl border border-navy/25 bg-white px-4 py-3 text-navy placeholder:text-body/70 focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/30;
+  }
+
+  .section-dark {
+    @apply bg-navy text-white;
+  }
+  .section-dark h2,
+  .section-dark h3 {
+    @apply text-white;
+  }
 }
 
 .reveal {
@@ -62,12 +121,10 @@ h4 {
     opacity 0.7s ease,
     transform 0.7s ease;
 }
-
 .reveal.is-visible {
   opacity: 1;
   transform: none;
 }
-
 .reveal-delay-1 {
   transition-delay: 0.1s;
 }
@@ -78,34 +135,16 @@ h4 {
   transition-delay: 0.3s;
 }
 
-.tilt-card {
-  transform-style: preserve-3d;
-  transition: transform 0.2s ease, box-shadow 0.3s ease;
-  will-change: transform;
-}
-
-.field {
-  @apply w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-white placeholder:text-white/45 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/40;
-}
-
-.field option {
-  color: #0b1f3a;
-}
-
-.section-dark {
-  @apply bg-navy text-white;
-}
-
-.section-dark h2,
-.section-dark h3 {
-  @apply text-white;
-}
-
 .grid-overlay {
   background-image:
     linear-gradient(rgba(201, 162, 39, 0.07) 1px, transparent 1px),
     linear-gradient(90deg, rgba(201, 162, 39, 0.07) 1px, transparent 1px);
   background-size: 48px 48px;
+}
+
+/* View Transitions (mejora progresiva; sin soporte el cambio es instantáneo). */
+::view-transition-group(*) {
+  animation-duration: 0.25s;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -117,13 +156,16 @@ h4 {
     transform: none;
     transition: none;
   }
-  .animate-ken-burns,
-  .animate-float,
-  .animate-bounce,
-  .animate-pulse {
-    animation: none !important;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
-  .tilt-card {
-    transform: none !important;
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 }
